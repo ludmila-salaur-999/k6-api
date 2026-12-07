@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "mssql": {
+      "command": "C:\\Users\\lsalaur\\OneDrive - Insight\\Documents\\PerfTest\\Java JSP Login Sample Project\\mcp-db\\mssql-mcp\\src\\MSSQL.MCP\\bin\\Debug\\net9.0\\MSSQL.MCP",
+      "env": {
+        "MSSQL_CONNECTION_STRING": "Server=localhost\\SQLEXPRESS;Database=User_Management;TrustServerCertificate=True;"
+      }
+    }
+  }
+}
